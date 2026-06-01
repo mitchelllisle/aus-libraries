@@ -1,0 +1,89 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary-bg:   #123b33;
+  --primary-bg-2: #1b4d42;
+  --primary-text: #f7faf8;
+  --base-bg:      #fbfcfb;
+  --base-bg-2:    #f3f7f4;
+  --base-bg-3:    #e2eee8;
+  --base-text:    #17221e;
+  --base-text-2:  #44524b;
+  --line:         #d0ddd8;
+  --accent:       #123b33;
+  --accent-hover: #1b4d42;
+  --container:    1140px;
+  --section-pad:  80px;
+  --radius:       5px;
+}
+
+[data-theme="dark"] {
+  --primary-bg:   #f59e0b;
+  --primary-bg-2: #d97706;
+  --primary-text: #111111;
+  --base-bg:      #0f1113;
+  --base-bg-2:    #171a1d;
+  --base-bg-3:    #22272b;
+  --base-text:    #f3f4f6;
+  --base-text-2:  #b8c0c7;
+  --line:         #2e3338;
+  --accent:       #f59e0b;
+  --accent-hover: #d97706;
+}
+
+body {
+  background: var(--base-bg);
+  color: var(--base-text);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100dvh;
+  transition: background .25s, color .2s;
+}
+
+#app { display: contents; }
+
+h1, h2, h3, h4 { line-height: 1.2; font-weight: 700; }
+p { color: var(--base-text-2); }
+a { color: var(--accent); }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section { padding: var(--section-pad) 0; }
+.section-alt { background: var(--base-bg-2); }
+.section-primary { background: var(--primary-bg); color: var(--primary-text); }
+.section-primary p { color: var(--primary-text); opacity: 0.85; }
+
+.chart-box {
+  margin-top: 2.5rem;
+  background: var(--base-bg-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem 2rem;
+}
+
+.kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--primary-bg);
+  margin-bottom: 0.75rem;
+}
+
+[data-theme="dark"] .kicker { color: var(--accent); }
+
+.muted { color: var(--base-text-2); font-size: 0.9rem; }
+
+@media (max-width: 768px) {
+  :root { --section-pad: 48px; }
+  .chart-box { padding: 1rem; }
+}

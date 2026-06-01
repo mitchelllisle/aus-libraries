@@ -1,0 +1,17 @@
+{
+  "name": "aus-libraries",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/fetch-data.mjs && vite build",
+    "preview": "vite preview",
+    "fetch": "node scripts/fetch-data.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "svelte": "^5.55.7",
+    "vite": "^6.0.0"
+  }
+}
