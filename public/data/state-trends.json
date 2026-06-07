@@ -1,0 +1,158 @@
+{
+  "_meta": {
+    "sources": [
+      "ALIA/NSLA Australian Public Library Statistical Report 2022-23 (national + state snapshot)",
+      "State Library of Queensland — Queensland Public Libraries Annual Statistics (data.qld.gov.au)",
+      "State Library of NSW — Public Library Statistics 2024-25 (pls.sl.nsw.gov.au)"
+    ],
+    "note": "ALIA national figures are totals for all Australian states/territories. State-level time series is available for QLD only (2010-2022). NSW has a single current-year data point."
+  },
+  "national": [
+    {
+      "year": "2018-19",
+      "visits": 110612784,
+      "members": 9051026,
+      "webVisits": 51901444
+    },
+    {
+      "year": "2019-20",
+      "visits": 84229103,
+      "members": 9320784,
+      "webVisits": 63627539
+    },
+    {
+      "year": "2020-21",
+      "visits": 57747548,
+      "members": 9048570,
+      "webVisits": 55077627
+    },
+    {
+      "year": "2021-22",
+      "visits": 56329191,
+      "members": 8407465,
+      "webVisits": 55607292
+    },
+    {
+      "year": "2022-23",
+      "visits": 78878875,
+      "members": 8260566,
+      "webVisits": 70615778
+    }
+  ],
+  "stateSnapshot2022_23": {
+    "ACT": {
+      "visits": 1340000,
+      "members": null
+    },
+    "NSW": {
+      "visits": 22850000,
+      "members": null
+    },
+    "NT": {
+      "visits": 800000,
+      "members": null
+    },
+    "QLD": {
+      "visits": 15810000,
+      "members": null
+    },
+    "SA": {
+      "visits": 7570000,
+      "members": null
+    },
+    "TAS": {
+      "visits": 2300000,
+      "members": null
+    },
+    "VIC": {
+      "visits": 20210000,
+      "members": null
+    },
+    "WA": {
+      "visits": 7980000,
+      "members": null
+    }
+  },
+  "QLD": {
+    "2010-11": {
+      "visits": 20765834,
+      "members": 1984545,
+      "circulation": 40511975,
+      "population": 4414460
+    },
+    "2011-12": {
+      "visits": 20439282,
+      "members": 2000854,
+      "circulation": 39629608,
+      "population": 4502545
+    },
+    "2012-13": {
+      "visits": 21520929,
+      "members": 2030649,
+      "circulation": 37808192,
+      "population": 4567676
+    },
+    "2013-14": {
+      "visits": 21970866,
+      "members": 2023381,
+      "circulation": 37209852,
+      "population": 4560782
+    },
+    "2014-15": {
+      "visits": 22343817,
+      "members": 2091304,
+      "circulation": 36415025,
+      "population": 4669639
+    },
+    "2015-16": {
+      "visits": 21670013,
+      "members": 2014056,
+      "circulation": 36098022,
+      "population": 4734984
+    },
+    "2016-17": {
+      "visits": 21906220,
+      "members": 2019453,
+      "circulation": 36053985,
+      "population": 4791161
+    },
+    "2017-18": {
+      "visits": 21395742,
+      "members": 1992104,
+      "circulation": 35347116,
+      "population": 4855272
+    },
+    "2018-19": {
+      "visits": 21420810,
+      "members": 1990997,
+      "circulation": 36878550,
+      "population": 4947157
+    },
+    "2019-20": {
+      "visits": 16326538,
+      "members": 2026804,
+      "circulation": 32760332,
+      "population": 5007189
+    },
+    "2020-21": {
+      "visits": 11886887,
+      "members": 2035019,
+      "circulation": 35974731,
+      "population": 5088772
+    },
+    "2021-22": {
+      "visits": 13181271,
+      "members": 2031736,
+      "circulation": 36922505,
+      "population": 5169234
+    }
+  },
+  "NSW": {
+    "2024-25": {
+      "visits": 28234782,
+      "members": 2983226,
+      "circulation": 40845658,
+      "webVisits": 14341696
+    }
+  }
+}

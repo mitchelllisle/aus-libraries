@@ -1,0 +1,86 @@
+{
+  "2010-11": {
+    "visits": 20765834,
+    "members": 1984545,
+    "circulation": 40511975,
+    "population": 4414460,
+    "councils": 59
+  },
+  "2011-12": {
+    "visits": 20439282,
+    "members": 2000854,
+    "circulation": 39629608,
+    "population": 4502545,
+    "councils": 59
+  },
+  "2012-13": {
+    "visits": 21520929,
+    "members": 2030649,
+    "circulation": 37808192,
+    "population": 4567676,
+    "councils": 58
+  },
+  "2013-14": {
+    "visits": 21970866,
+    "members": 2023381,
+    "circulation": 37209852,
+    "population": 4560782,
+    "councils": 62
+  },
+  "2014-15": {
+    "visits": 22343817,
+    "members": 2091304,
+    "circulation": 36415025,
+    "population": 4669639,
+    "councils": 62
+  },
+  "2015-16": {
+    "visits": 21670013,
+    "members": 2014056,
+    "circulation": 36098022,
+    "population": 4734984,
+    "councils": 62
+  },
+  "2016-17": {
+    "visits": 21906220,
+    "members": 2019453,
+    "circulation": 36053985,
+    "population": 4791161,
+    "councils": 62
+  },
+  "2017-18": {
+    "visits": 21395742,
+    "members": 1992104,
+    "circulation": 35347116,
+    "population": 4855272,
+    "councils": 62
+  },
+  "2018-19": {
+    "visits": 21420810,
+    "members": 1990997,
+    "circulation": 36878550,
+    "population": 4947157,
+    "councils": 74
+  },
+  "2019-20": {
+    "visits": 16326538,
+    "members": 2026804,
+    "circulation": 32760332,
+    "population": 5007189,
+    "councils": 74
+  },
+  "2020-21": {
+    "visits": 11886887,
+    "members": 2035019,
+    "circulation": 35974731,
+    "population": 5088772,
+    "councils": 74
+  },
+  "2021-22": {
+    "visits": 13181271,
+    "members": 2031736,
+    "circulation": 36922505,
+    "population": 5169234,
+    "councils": 73
+  }
+}

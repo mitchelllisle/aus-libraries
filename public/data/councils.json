@@ -1,0 +1,1326 @@
+{
+  "NSW": {
+    "albury": {
+      "visits": 192085,
+      "members": 28197,
+      "circulation": null,
+      "webVisits": null,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "armidale": {
+      "visits": 97130,
+      "members": 11010,
+      "circulation": 216857,
+      "webVisits": 7025,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "balranald": {
+      "visits": 5956,
+      "members": 799,
+      "circulation": 13335,
+      "webVisits": 532,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "bathurst": {
+      "visits": 102754,
+      "members": 11061,
+      "circulation": 210146,
+      "webVisits": 29526,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "bayside": {
+      "visits": 489811,
+      "members": 29043,
+      "circulation": 447408,
+      "webVisits": 139048,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "bega valley": {
+      "visits": 136043,
+      "members": 9406,
+      "circulation": 225647,
+      "webVisits": 10081,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "big sky": {
+      "visits": 52237,
+      "members": 987,
+      "circulation": 29428,
+      "webVisits": 7455,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "blacktown": {
+      "visits": 903384,
+      "members": 173573,
+      "circulation": 1372224,
+      "webVisits": 308590,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "blue mountains": {
+      "visits": 349807,
+      "members": 28755,
+      "circulation": 542822,
+      "webVisits": 215393,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "bourke": {
+      "visits": 8898,
+      "members": 736,
+      "circulation": 7687,
+      "webVisits": 4100,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "broken hill": {
+      "visits": 27005,
+      "members": 8061,
+      "circulation": 47474,
+      "webVisits": 2298,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "burwood": {
+      "visits": 346441,
+      "members": 29835,
+      "circulation": 221197,
+      "webVisits": 153974,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "camden": {
+      "visits": 667046,
+      "members": 79627,
+      "circulation": 279027,
+      "webVisits": 196504,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "campbelltown": {
+      "visits": 331134,
+      "members": 82379,
+      "circulation": 427690,
+      "webVisits": 463012,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "canada bay": {
+      "visits": 459230,
+      "members": 33730,
+      "circulation": 507381,
+      "webVisits": 59247,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "canterbury bankstown": {
+      "visits": 986879,
+      "members": 67490,
+      "circulation": 783407,
+      "webVisits": 20049,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "central coast": {
+      "visits": 681475,
+      "members": 64006,
+      "circulation": 1491184,
+      "webVisits": 411234,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "central northern": {
+      "visits": 212496,
+      "members": 18793,
+      "circulation": 376304,
+      "webVisits": 110281,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "central west": {
+      "visits": 177831,
+      "members": 38788,
+      "circulation": 418026,
+      "webVisits": 1341358,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "cessnock": {
+      "visits": 122758,
+      "members": 12951,
+      "circulation": 183561,
+      "webVisits": 40675,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "clarence": {
+      "visits": 244591,
+      "members": 30561,
+      "circulation": 376447,
+      "webVisits": 239796,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "cobar": {
+      "visits": 17984,
+      "members": 1882,
+      "circulation": 13403,
+      "webVisits": 0,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "coffs harbour": {
+      "visits": 366998,
+      "members": 48260,
+      "circulation": 364686,
+      "webVisits": 112731,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "cumberland": {
+      "visits": 680445,
+      "members": 43089,
+      "circulation": 506968,
+      "webVisits": 173736,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "edward river": {
+      "visits": 25340,
+      "members": 2124,
+      "circulation": 40558,
+      "webVisits": 1342,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "eurobodalla": {
+      "visits": 129270,
+      "members": 20350,
+      "circulation": 218918,
+      "webVisits": 31092,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "fairfield": {
+      "visits": 510686,
+      "members": 163312,
+      "circulation": 287899,
+      "webVisits": 202105,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "georges river": {
+      "visits": 455520,
+      "members": 49403,
+      "circulation": 756556,
+      "webVisits": 150412,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "glen innes severn": {
+      "visits": 35048,
+      "members": 4751,
+      "circulation": 51665,
+      "webVisits": 0,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "goulburn mulwaree": {
+      "visits": 73191,
+      "members": 11167,
+      "circulation": 128456,
+      "webVisits": 80997,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "grenfell": {
+      "visits": 4712,
+      "members": 933,
+      "circulation": 13392,
+      "webVisits": 0,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "gunnedah": {
+      "visits": 62370,
+      "members": 4167,
+      "circulation": 19931,
+      "webVisits": 1886,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "hawkesbury": {
+      "visits": 123860,
+      "members": 18112,
+      "circulation": 279438,
+      "webVisits": 20000,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "hills": {
+      "visits": 921545,
+      "members": 77688,
+      "circulation": 1587044,
+      "webVisits": 168264,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "hilltops": {
+      "visits": 39791,
+      "members": 7256,
+      "circulation": 48429,
+      "webVisits": 0,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "hornsby": {
+      "visits": 713129,
+      "members": 46758,
+      "circulation": 1050153,
+      "webVisits": 206484,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "inner west": {
+      "visits": 1302835,
+      "members": 83941,
+      "circulation": 1643458,
+      "webVisits": 194437,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "inverell": {
+      "visits": 51657,
+      "members": 4046,
+      "circulation": 128592,
+      "webVisits": 8176,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "kempsey": {
+      "visits": 74438,
+      "members": 11621,
+      "circulation": 206443,
+      "webVisits": 39100,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "kiama": {
+      "visits": 89289,
+      "members": 11114,
+      "circulation": 149453,
+      "webVisits": 40274,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "ku ring gai": {
+      "visits": 452980,
+      "members": 35747,
+      "circulation": 875657,
+      "webVisits": 222763,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "lachlan": {
+      "visits": 13934,
+      "members": 3088,
+      "circulation": 14336,
+      "webVisits": 948,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "lake macquarie": {
+      "visits": 532558,
+      "members": 75009,
+      "circulation": 982744,
+      "webVisits": 220800,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "lane cove": {
+      "visits": 525610,
+      "members": 25676,
+      "circulation": 674292,
+      "webVisits": 95416,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "lithgow": {
+      "visits": 76677,
+      "members": 5853,
+      "circulation": 49923,
+      "webVisits": 35010,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "liverpool": {
+      "visits": 655030,
+      "members": 68632,
+      "circulation": 977278,
+      "webVisits": 785135,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "macquarie": {
+      "visits": 184556,
+      "members": 35435,
+      "circulation": 347787,
+      "webVisits": 83741,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "maitland": {
+      "visits": 194750,
+      "members": 27741,
+      "circulation": 379356,
+      "webVisits": 146696,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "midcoast": {
+      "visits": 289329,
+      "members": 27799,
+      "circulation": 674916,
+      "webVisits": 76000,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "mid western": {
+      "visits": 82049,
+      "members": 13995,
+      "circulation": 100787,
+      "webVisits": 83527,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "mosman": {
+      "visits": 256663,
+      "members": 14508,
+      "circulation": 342103,
+      "webVisits": 189128,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "murray river": {
+      "visits": 13179,
+      "members": 2438,
+      "circulation": 63105,
+      "webVisits": 29326,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "muswellbrook": {
+      "visits": 38000,
+      "members": 11396,
+      "circulation": 41916,
+      "webVisits": 26975,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "nambucca": {
+      "visits": 59199,
+      "members": 11649,
+      "circulation": null,
+      "webVisits": 7022,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "newcastle": {
+      "visits": 695272,
+      "members": 170875,
+      "circulation": 1752373,
+      "webVisits": 212520,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "north sydney": {
+      "visits": 315540,
+      "members": 20849,
+      "circulation": 610479,
+      "webVisits": 338732,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "north western": {
+      "visits": 29860,
+      "members": 6685,
+      "circulation": 57790,
+      "webVisits": 2157,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "northern beaches": {
+      "visits": 1057401,
+      "members": 73724,
+      "circulation": 1510505,
+      "webVisits": 408384,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "oberon": {
+      "visits": 42214,
+      "members": 2319,
+      "circulation": 13199,
+      "webVisits": 0,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "parkes": {
+      "visits": 44217,
+      "members": 5023,
+      "circulation": 36474,
+      "webVisits": 7940,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "parramatta": {
+      "visits": 1589078,
+      "members": 99442,
+      "circulation": 1187991,
+      "webVisits": 350990,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "penrith": {
+      "visits": 350819,
+      "members": 48192,
+      "circulation": 540739,
+      "webVisits": 177866,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "port macquarie hastings": {
+      "visits": 302449,
+      "members": 33987,
+      "circulation": 688257,
+      "webVisits": 336062,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "queanbeyan palerang": {
+      "visits": 127305,
+      "members": 9824,
+      "circulation": 216594,
+      "webVisits": 93829,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "randwick": {
+      "visits": 425685,
+      "members": 53595,
+      "circulation": 870199,
+      "webVisits": 271400,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "richmond tweed": {
+      "visits": 803319,
+      "members": 102621,
+      "circulation": 1770312,
+      "webVisits": 311126,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "richmond upper clarence": {
+      "visits": 113523,
+      "members": 11083,
+      "circulation": 150349,
+      "webVisits": 39402,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "riverina": {
+      "visits": 329397,
+      "members": 19214,
+      "circulation": 329402,
+      "webVisits": 30060,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "ryde": {
+      "visits": 704220,
+      "members": 64712,
+      "circulation": 919059,
+      "webVisits": 241718,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "shellharbour": {
+      "visits": 205806,
+      "members": 26800,
+      "circulation": 626151,
+      "webVisits": 500184,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "shoalhaven": {
+      "visits": 312410,
+      "members": 34299,
+      "circulation": 423947,
+      "webVisits": 204434,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "singleton": {
+      "visits": 69570,
+      "members": 6749,
+      "circulation": 139547,
+      "webVisits": 36415,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "snowy monaro": {
+      "visits": 67942,
+      "members": 7807,
+      "circulation": 76731,
+      "webVisits": 10402,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "strathfield": {
+      "visits": 170423,
+      "members": 33968,
+      "circulation": 299317,
+      "webVisits": 18873,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "sutherland": {
+      "visits": 713026,
+      "members": 78285,
+      "circulation": 1292983,
+      "webVisits": 361798,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "sydney": {
+      "visits": 1002416,
+      "members": 81861,
+      "circulation": 1685934,
+      "webVisits": 752259,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "tenterfield": {
+      "visits": 15224,
+      "members": 1081,
+      "circulation": 20654,
+      "webVisits": 17407,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "upper hunter": {
+      "visits": 43505,
+      "members": 6410,
+      "circulation": 35096,
+      "webVisits": 2592,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "upper lachlan": {
+      "visits": 34669,
+      "members": 2513,
+      "circulation": 30532,
+      "webVisits": 28102,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "wagga wagga": {
+      "visits": 147472,
+      "members": 19186,
+      "circulation": 284990,
+      "webVisits": 60439,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "waverley": {
+      "visits": 483249,
+      "members": 27454,
+      "circulation": 380489,
+      "webVisits": 421028,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "wentworth": {
+      "visits": 21434,
+      "members": 1186,
+      "circulation": 17226,
+      "webVisits": 3736,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "western riverina": {
+      "visits": 161580,
+      "members": 24360,
+      "circulation": 219632,
+      "webVisits": 7733,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "willoughby": {
+      "visits": 832292,
+      "members": 50804,
+      "circulation": 852256,
+      "webVisits": 916226,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "wingecarribee": {
+      "visits": 138509,
+      "members": 28659,
+      "circulation": 315193,
+      "webVisits": 52972,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "wollondilly": {
+      "visits": 45140,
+      "members": 7742,
+      "circulation": 107163,
+      "webVisits": 63541,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "wollongong": {
+      "visits": 521207,
+      "members": 59864,
+      "circulation": 1437902,
+      "webVisits": 585124,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "woollahra": {
+      "visits": 628271,
+      "members": 28487,
+      "circulation": 620085,
+      "webVisits": 282544,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "yass valley": {
+      "visits": 42725,
+      "members": 4838,
+      "circulation": 60781,
+      "webVisits": 0,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "nsw median": {
+      "visits": 184556,
+      "members": 24360,
+      "circulation": 299317,
+      "webVisits": 80997,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "nsw average": {
+      "visits": 317244.7415730337,
+      "members": 33519.393258426964,
+      "circulation": 463255.8202247191,
+      "webVisits": 162218.24719101124,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    },
+    "nsw total": {
+      "visits": 28234782,
+      "members": 2983226,
+      "circulation": 41229768,
+      "webVisits": 14437424,
+      "year": "2024-25",
+      "source": "NSW Public Library Statistics"
+    }
+  },
+  "QLD": {
+    "aurukun": {
+      "visits": 3500,
+      "members": 173,
+      "circulation": 114,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "balonne": {
+      "visits": 10000,
+      "members": 2017,
+      "circulation": 22586,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "banana": {
+      "visits": 50937,
+      "members": 4489,
+      "circulation": 64551,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "barcaldine": {
+      "visits": 9538,
+      "members": 797,
+      "circulation": 23174,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "barcoo": {
+      "visits": 5000,
+      "members": 302,
+      "circulation": 1381,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "blackall tambo": {
+      "visits": 6093,
+      "members": 434,
+      "circulation": 10281,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "boulia": {
+      "visits": 1006,
+      "members": 130,
+      "circulation": 2402,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "brisbane": {
+      "visits": 3778259,
+      "members": 453420,
+      "circulation": 9751360,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "bulloo": {
+      "visits": 824,
+      "members": 188,
+      "circulation": 752,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "bundaberg": {
+      "visits": 170002,
+      "members": 26015,
+      "circulation": 610776,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "burdekin": {
+      "visits": 39735,
+      "members": 3732,
+      "circulation": 60634,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "burke": {
+      "visits": 80,
+      "members": 104,
+      "circulation": 212,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "cairns": {
+      "visits": 583184,
+      "members": 44269,
+      "circulation": 822551,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "carpentaria": {
+      "visits": 1545,
+      "members": 321,
+      "circulation": 3940,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "cassowary coast": {
+      "visits": 156525,
+      "members": 11225,
+      "circulation": 152263,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "central highlands": {
+      "visits": 61909,
+      "members": 17671,
+      "circulation": 115270,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "charters towers": {
+      "visits": 33302,
+      "members": 3606,
+      "circulation": 35358,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "cherbourg aboriginal": {
+      "visits": 1600,
+      "members": 488,
+      "circulation": 145,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "cloncurry": {
+      "visits": 6741,
+      "members": 653,
+      "circulation": 9111,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "cook": {
+      "visits": 11582,
+      "members": 1451,
+      "circulation": 25594,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "croydon": {
+      "visits": 7280,
+      "members": 156,
+      "circulation": 671,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "diamantina": {
+      "visits": 500,
+      "members": 143,
+      "circulation": 371,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "douglas": {
+      "visits": 60000,
+      "members": 3450,
+      "circulation": 75958,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "etheridge": {
+      "visits": 527,
+      "members": 398,
+      "circulation": 2098,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "flinders": {
+      "visits": 16162,
+      "members": 1510,
+      "circulation": 8264,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "fraser coast": {
+      "visits": 269431,
+      "members": 43864,
+      "circulation": 870276,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "gladstone": {
+      "visits": 215961,
+      "members": 14046,
+      "circulation": 353627,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "gold coast": {
+      "visits": 1267371,
+      "members": 315216,
+      "circulation": 6407727,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "goondiwindi": {
+      "visits": 11712,
+      "members": 4704,
+      "circulation": 42738,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "gympie": {
+      "visits": 184946,
+      "members": 22617,
+      "circulation": 549777,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "hinchinbrook": {
+      "visits": 6998,
+      "members": 3601,
+      "circulation": 38612,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "hope vale aboriginal": {
+      "visits": 1196,
+      "members": 75,
+      "circulation": 191,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "ipswich": {
+      "visits": 734384,
+      "members": 47545,
+      "circulation": 1286899,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "isaac": {
+      "visits": 47219,
+      "members": 9854,
+      "circulation": 96108,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "livingstone": {
+      "visits": 83547,
+      "members": 12962,
+      "circulation": 165429,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "lockhart river aboriginal": {
+      "visits": 1300,
+      "members": 41,
+      "circulation": 70,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "lockyer valley": {
+      "visits": 69905,
+      "members": 16507,
+      "circulation": 140430,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "logan": {
+      "visits": 947337,
+      "members": 113798,
+      "circulation": 2264172,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "longreach": {
+      "visits": 22200,
+      "members": 1700,
+      "circulation": 9619,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "mackay": {
+      "visits": 271051,
+      "members": 49506,
+      "circulation": 997882,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "maranoa": {
+      "visits": 33225,
+      "members": 2955,
+      "circulation": 55326,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "mareeba": {
+      "visits": 60875,
+      "members": 6679,
+      "circulation": 90848,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "mckinlay": {
+      "visits": 22063,
+      "members": 371,
+      "circulation": 2422,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "moreton bay": {
+      "visits": 1054834,
+      "members": 255681,
+      "circulation": 3370594,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "mount isa": {
+      "visits": 27952,
+      "members": 9845,
+      "circulation": 36155,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "murweh": {
+      "visits": 8774,
+      "members": 1350,
+      "circulation": 20723,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "napranum aboriginal": {
+      "visits": 1350,
+      "members": 235,
+      "circulation": 351,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "noosa": {
+      "visits": 176241,
+      "members": 29193,
+      "circulation": 556203,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "north burnett": {
+      "visits": 51445,
+      "members": 3883,
+      "circulation": 37245,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "northern peninsula area": {
+      "visits": 920,
+      "members": 456,
+      "circulation": 478,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "palm island aboriginal": {
+      "visits": 100,
+      "members": 84,
+      "circulation": 46,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "paroo": {
+      "visits": 12755,
+      "members": 823,
+      "circulation": 8211,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "pormpuraaw aboriginal": {
+      "visits": 1600,
+      "members": 34,
+      "circulation": 23,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "quilpie": {
+      "visits": 5969,
+      "members": 307,
+      "circulation": 3633,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "redland": {
+      "visits": 325979,
+      "members": 27708,
+      "circulation": 813599,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "richmond": {
+      "visits": 480,
+      "members": 221,
+      "circulation": 439,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "rockhampton": {
+      "visits": 143145,
+      "members": 20217,
+      "circulation": 437772,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "scenic rim": {
+      "visits": 128209,
+      "members": 32229,
+      "circulation": 161670,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "somerset": {
+      "visits": 63486,
+      "members": 8132,
+      "circulation": 92434,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "south burnett": {
+      "visits": 146079,
+      "members": 20409,
+      "circulation": 147076,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "southern downs regioinal": {
+      "visits": 79430,
+      "members": 14667,
+      "circulation": 292657,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "sunshine coast": {
+      "visits": 706749,
+      "members": 107310,
+      "circulation": 2993933,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "tablelands": {
+      "visits": 97145,
+      "members": 7028,
+      "circulation": 149415,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "toowoomba": {
+      "visits": 244321,
+      "members": 64185,
+      "circulation": 1504440,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "torres": {
+      "visits": 1200,
+      "members": 772,
+      "circulation": 1637,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "torres strait island": {
+      "visits": 4395,
+      "members": 975,
+      "circulation": 1253,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "townsville": {
+      "visits": 427782,
+      "members": 153013,
+      "circulation": 726279,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "weipa town authority": {
+      "visits": 5841,
+      "members": 659,
+      "circulation": 11313,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "western downs": {
+      "visits": 74322,
+      "members": 13492,
+      "circulation": 180563,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "whitsunday": {
+      "visits": 89788,
+      "members": 14427,
+      "circulation": 190292,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "winton": {
+      "visits": 31774,
+      "members": 798,
+      "circulation": 11366,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "wujal wujal aboriginal": {
+      "visits": 1904,
+      "members": 108,
+      "circulation": 490,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    },
+    "yarrabah aboriginal": {
+      "visits": 750,
+      "members": 312,
+      "circulation": 245,
+      "webVisits": null,
+      "year": "2021-22",
+      "source": "Queensland Public Library Statistics"
+    }
+  }
+}

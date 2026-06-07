@@ -1,0 +1,74 @@
+[
+  {
+    "id": "vic",
+    "state": "VIC",
+    "name": "State Library of Victoria",
+    "file": "State_Library_of_Victoria,_La_Trobe_Reading_Room.jpg",
+    "website": "https://www.slv.vic.gov.au",
+    "caption": "The La Trobe Reading Room, open since 1913 — one of the world's great reading spaces.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/State_Library_of_Victoria%2C_La_Trobe_Reading_Room.jpg/960px-State_Library_of_Victoria%2C_La_Trobe_Reading_Room.jpg"
+  },
+  {
+    "id": "nsw",
+    "state": "NSW",
+    "name": "State Library of New South Wales",
+    "file": "State_Library_of_NSW.jpg",
+    "website": "https://www.sl.nsw.gov.au",
+    "caption": "The Mitchell building on Macquarie Street holds priceless colonial records.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/State_Library_of_NSW.jpg/960px-State_Library_of_NSW.jpg"
+  },
+  {
+    "id": "qld",
+    "state": "QLD",
+    "name": "State Library of Queensland",
+    "file": "Exterior_of_the_State_Library_of_Queensland,_2021.jpg",
+    "website": "https://www.slq.qld.gov.au",
+    "caption": "South Bank's cultural centrepiece, open to all Queenslanders.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Exterior_of_the_State_Library_of_Queensland%2C_2021.jpg/960px-Exterior_of_the_State_Library_of_Queensland%2C_2021.jpg"
+  },
+  {
+    "id": "wa",
+    "state": "WA",
+    "name": "State Library of Western Australia",
+    "file": "State_Library_of_Western_Australia.jpg",
+    "website": "https://www.slwa.wa.gov.au",
+    "caption": "At the heart of Perth's Cultural Centre.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/State_Library_of_Western_Australia.jpg/960px-State_Library_of_Western_Australia.jpg"
+  },
+  {
+    "id": "sa",
+    "state": "SA",
+    "name": "State Library of South Australia",
+    "file": "State_Library_of_South_Australia_in_2012,_crop.jpg",
+    "website": "https://www.slsa.sa.gov.au",
+    "caption": "One of Australia's oldest public libraries, on North Terrace Adelaide.",
+    "imageUrl": null
+  },
+  {
+    "id": "act",
+    "state": "ACT",
+    "name": "National Library of Australia",
+    "file": "National_Library_of_Australia_Canberra_Dusk_Panorama_2014.jpg",
+    "website": "https://www.nla.gov.au",
+    "caption": "Canberra's national repository, holding over 10 million items.",
+    "imageUrl": null
+  },
+  {
+    "id": "tas",
+    "state": "TAS",
+    "name": "State Library of Tasmania",
+    "file": "State_Library_of_Tasmania,_Hobart.jpg",
+    "website": "https://www.libraries.tas.gov.au",
+    "caption": "Hobart's State Library, first opened 1870.",
+    "imageUrl": null
+  },
+  {
+    "id": "nt",
+    "state": "NT",
+    "name": "Northern Territory Library",
+    "file": "Northern_Territory_Library_-_Darwin.jpg",
+    "website": "https://www.ntl.nt.gov.au",
+    "caption": "Darwin's territory library, a hub for remote and First Nations communities.",
+    "imageUrl": null
+  }
+]
